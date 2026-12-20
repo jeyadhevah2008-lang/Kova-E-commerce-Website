@@ -1,0 +1,11 @@
+{
+  "name": "kova-ecommerce",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix shop-client run dev",
+    "build": "npm --prefix shop-client run build",
+    "preview": "npm --prefix shop-client run preview",
+    "install:client": "npm --prefix shop-client install"
+  }
+}
