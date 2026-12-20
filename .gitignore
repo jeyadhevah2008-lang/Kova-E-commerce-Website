@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+shop-client/node_modules/
+
+# Build output
+shop-client/dist/
+shop-client/dist-ssr/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+shop-client/.env
+shop-client/.env.local
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor dirs
+.vscode/
+.idea/
+
+# Runtime user-uploaded files can be ignored except seeded assets
+!shop-api/uploads/product-*.png
+!shop-api/uploads/product-*.jpg
+!shop-api/uploads/product-*.webp
